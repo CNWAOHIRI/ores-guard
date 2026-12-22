@@ -1,0 +1,13 @@
+{
+  "name": "ores-guard",
+  "author": "Ores Tech",
+  "description": "Reserve tool budgets in SQLite using unique request IDs. Reservations do not transfer funds.",
+  "private": true,
+  "version": "0.10.0",
+  "type": "module",
+  "exports": "./guard/index.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
