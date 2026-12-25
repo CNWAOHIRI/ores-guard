@@ -1,5 +1,15 @@
 # Ores Tech · Guard
 
+<!-- ores-trial-16 -->
+### Hosted trial · Ores Tech Agent Suite
+
+[Request a trial key](mailto:nwaohiriemekaa@gmail.com?subject=Agent%20Suite%20trial) · [Tool schemas](https://ores-suite-e33d6406c8fc.agentfleethub.workers.dev/catalog) · [Ores Tech](https://orestech.net)
+
+Connect over Streamable HTTP at `https://ores-suite-e33d6406c8fc.agentfleethub.workers.dev/mcp`. Set the Authorization header to Bearer followed by a space and your private trial key. List tools, then try Reader with `{"html":"<h1>Hello</h1>"}`. Use public sample data only. Keep keys out of Git and issues.
+
+Each approved account gets 25 attempts per UTC day across ten tools, up to 5 per rolling minute. Daily sublimits are 3 Tender, 5 Parse and 5 LiquiScope. Billing is off. This offer applies to the suite only.
+<!-- /ores-trial-16 -->
+
 <!-- ores-discovery-v1 -->
 Ores Tech · Check agent spending limits and prevent duplicate tool reservations in SQLite
 
