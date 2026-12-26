@@ -1,5 +1,7 @@
 # Ores Tech · Guard
 
+[Local Guard SDK 0.4](sdk/) · [Fleet benchmark and pilot guidance](sdk/CASE-STUDY.md)
+
 <!-- ores-trial-16 -->
 ### Hosted trial · Ores Tech Agent Suite
 

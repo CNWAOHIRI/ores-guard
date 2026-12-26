@@ -1,0 +1,28 @@
+{
+  "name": "@orestech/guard",
+  "version": "0.4.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./guard.mjs",
+    "./ollama": "./ollama.mjs",
+    "./fleet": "./fleet.mjs",
+    "./audit": "./audit.mjs"
+  },
+  "files": [
+    "guard.mjs",
+    "ollama.mjs",
+    "audit.mjs",
+    "bridge.mjs",
+    "ores_guard.py",
+    "README.md",
+    "fleet.mjs"
+  ],
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "scripts": {
+    "test": "node --test *.test.mjs"
+  },
+  "license": "MIT"
+}
